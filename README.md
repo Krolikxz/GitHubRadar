@@ -1,2 +1,85 @@
-# GitHubRadar
-Подборка открытых GitHub-проектов для разработчиков: CLI, MCP, AI-агенты, локальные модели. Разборы в телеграм-канале GitHub Radar: https://t.me/GitHub_search_auto
+# GitHub Radar
+
+Подборка открытых GitHub-проектов, которые мы разбираем в телеграм-канале **[GitHub Radar](https://t.me/GitHub_search_auto)** - каждый день новый проект: что работает на практике, где ломается и сколько стоит.
+
+Здесь то же самое, но списком. Все проекты - open source, звезды и описания сняты через GitHub API. Разборы с примерами команд - в канале.
+
+## Как пользоваться
+
+- Нужен CLI для агента -> **CLI и инструменты для агентов**
+- Нужны навыки и готовые агенты -> **Навыки и агенты**
+- Нужен MCP-сервер или локальная модель -> **MCP и локальные модели**
+- CI/CD, безопасность, железо -> **Инфраструктура и качество**
+- Мелочи для повседневной работы -> **Утилиты**
+
+Полные разборы: https://t.me/GitHub_search_auto
+
+---
+
+## CLI и инструменты для агентов
+
+| Проект | Что это | Язык | Лицензия | Звезды |
+|---|---|---|---|---|
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Обвязка любого софта в CLI, который понимает агент | Python | Apache-2.0 | 72 633 |
+| [googleworkspace/cli](https://github.com/googleworkspace/cli) | CLI для Google Workspace API | Rust | Apache-2.0 | 32 727 |
+| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | Чтение и правка Word, Excel, PDF агентом | C# | Apache-2.0 | 33 947 |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Прокси, режущий расход токенов на 60-90% | Rust | Apache-2.0 | 89 482 |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Управление компьютером из командной строки | Rust | Apache-2.0 | 28 795 |
+| [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) | Headless-браузер для агентов и скрапинга | Rust | Apache-2.0 | 39 630 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Кодовая база превращается в запросаемый граф знаний | Python | Apache-2.0 | 159 668 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Разбор чужого софта, чтобы собрать свой | Rust | Apache-2.0 | 51 606 |
+| [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Контроль стоимости агентов по факту работы | Python | MIT | 8 779 |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | Навык, убирающий признак ИИ-интерфейса | JavaScript | CC-BY-4.0 | 28 934 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Сжатие вывода инструментов до отправки в модель | Python | Apache-2.0 | 81 885 |
+
+## Навыки и агенты
+
+| Проект | Что это | Язык | Лицензия | Звезды |
+|---|---|---|---|---|
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Инженерные навыки для агентов | JavaScript | MIT | 124 109 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Сканер уязвимостей в навыках агентов | Python | Apache-2.0 | 29 442 |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | Набор готовых агентов под задачи | Shell | MIT | 174 152 |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Промпты превращаются в проверяемый код | JavaScript | MIT | 6 105 |
+| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 18 уроков по сборке агентов | Jupyter | MIT | 82 794 |
+| [storytold/photocraft](https://github.com/storytold/photocraft) | Фоторедактор на чистом Rust | Rust | Apache-2.0 | 84 079 |
+| [anomalyco/rune](https://github.com/anomalyco/rune) | Нативный UI-фреймворк | Rust | MIT | 10 309 |
+
+## MCP и локальные модели
+
+| Проект | Что это | Язык | Лицензия | Звезды |
+|---|---|---|---|---|
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | Референсные серверы MCP | TypeScript | своя | 92 752 |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | Большие модели на обычном железе, в один клик | C++ | MIT | 60 182 |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Единая точка доступа к 284 бесплатным моделям | TypeScript | MIT | 93 472 |
+| [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | Движок памяти и контекста, работает локально | TypeScript | MIT | 32 171 |
+| [openai/math](https://github.com/openai/math) | Формализация математических доказательств | Lean | Apache-2.0 | 19 136 |
+| [peach-mitao/peach](https://github.com/peach-mitao/peach) | Локальный сборщик метаданных видео | Python | AGPL-3.0 | 15 823 |
+
+## Инфраструктура и качество
+
+| Проект | Что это | Язык | Лицензия | Звезды |
+|---|---|---|---|---|
+| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | Открытый агент для надёжности CI/CD | Python | Apache-2.0 | 18 361 |
+| [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | Разгон GeForce для ИИ-задач | C | - | 22 987 |
+| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | Движок для команд и их агентов, self-hosted | JavaScript | MIT | 10 467 |
+| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | Обслуживание DeepSeek Harness: диагностика и откат | JavaScript | MIT | 17 084 |
+| [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) | Опыт SteamOS на Android | Kotlin | GPL-3.0 | 24 329 |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Открытая замена Grok Bot с виртуальной машиной | TypeScript | Apache-2.0 | 31 820 |
+| [lexmount/moli](https://github.com/lexmount/moli) | Лёгкий headless-браузер на Rust | Rust | Apache-2.0 | 25 089 |
+| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Личный агент, целиком на своём ПК | TypeScript | своя | 6 531 |
+| [seedds/nxnative](https://github.com/seedds/nxnative) | Игры с iPhone и iPad запускаются нативно | Objective-C | MIT | 17 558 |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | Пересборка софта с нуля с открытым кодом | JavaScript | MIT | 10 748 |
+
+## Утилиты
+
+| Проект | Что это | Язык | Лицензия | Звезды |
+|---|---|---|---|---|
+| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | Конвертер 300+ форматов офлайн | C# | MIT | 35 473 |
+| [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | Отключение рекламы и рекомендаций на Android | Python | MIT | 9 583 |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Чистый домашний экран для Android TV и Google TV | Python | своя | 64 246 |
+| [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) | Домашний экран без рекламы для телевизоров | Java | MIT | 7 109 |
+| [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) | Рабочий стол в стиле tvOS для Android TV | Kotlin | MIT | 14 515 |
+
+## Лицензия
+
+README на MIT. Код проектов - под лицензиями их авторов, у каждого своя.
