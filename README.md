@@ -2,7 +2,7 @@
 
 Подборка открытых GitHub-проектов, которые мы разбираем в телеграм-канале **[GitHub Radar](https://t.me/GitHubRadarRu)** - каждый день новый проект: что работает на практике, где ломается и сколько стоит.
 
-Здесь то же самое, но списком. Все проекты - open source, звезды и описания сняты через GitHub API. Разборы с примерами команд - в канале.
+Здесь то же самое, но списком. Каталог включает проекты с открытым кодом и открытым ядром; условия лицензирования указаны отдельно. Звезды - снимки данных GitHub API на момент добавления. Разборы с примерами команд - в канале.
 
 ## Как пользоваться
 
@@ -79,6 +79,20 @@
 | [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Чистый домашний экран для Android TV и Google TV | Python | своя | 64 246 |
 | [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) | Домашний экран без рекламы для телевизоров | Java | MIT | 7 109 |
 | [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) | Рабочий стол в стиле tvOS для Android TV | Kotlin | MIT | 14 515 |
+
+## Новые разборы
+
+Проекты с открытым кодом или открытым ядром. Данные GitHub API и условия лицензирования проверены 28.12.2026; звезды со временем меняются. В колонке «Разбор» — ссылка на конкретную опубликованную запись канала.
+
+| Проект | Тема и категория | Что это | Язык | Лицензия | Звезды | Разбор |
+|---|---|---|---|---|---:|---|
+| [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | Разработка · терминалы | Терминал для macOS, Linux и Windows с блоками команд и подключением локальных или облачных AI-моделей | Go | [Apache-2.0](https://github.com/wavetermdev/waveterm/blob/main/LICENSE) | 22 886 | [Пост 459](https://t.me/GitHubRadarRu/459) |
+| [opendatalab/PDF-Extract-Kit](https://github.com/opendatalab/PDF-Extract-Kit) | AI · документы | Извлечение структуры, текста и формул из сложных PDF с помощью моделей распознавания | Python | [AGPL-3.0](https://github.com/opendatalab/PDF-Extract-Kit/blob/main/LICENSE.md) | 10 089 | [Пост 460](https://t.me/GitHubRadarRu/460) |
+| [oxipng/oxipng](https://github.com/oxipng/oxipng) | Техника · изображения | Многопоточная оптимизация PNG без потери качества | Rust | [MIT](https://github.com/oxipng/oxipng/blob/master/LICENSE) | 4 414 | [Пост 461](https://t.me/GitHubRadarRu/461) |
+| [algolia/docsearch](https://github.com/algolia/docsearch) | Разработка · документация | Открытый клиент поиска по документации; для индекса нужен сервис/настройка поиска | TypeScript | [MIT (клиент)](https://github.com/algolia/docsearch/blob/main/LICENSE) | 4 404 | [Пост 462](https://t.me/GitHubRadarRu/462) |
+| [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit) | Разработка · Git | Графический клиент Git для Windows, macOS и Linux | C# | [MIT](https://github.com/sourcegit-org/sourcegit/blob/master/LICENSE) | 6 931 | [Пост 463](https://t.me/GitHubRadarRu/463) |
+| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Техника · PDF | Редактирование, преобразование и автоматизация PDF на своем сервере; часть функций лицензируется отдельно | TypeScript | [Open-core: MIT + отдельные лицензии](https://github.com/Stirling-Tools/Stirling-PDF/blob/main/LICENSE) | 100 117 | [Пост 464](https://t.me/GitHubRadarRu/464) |
+| [little-brother/sqlite-gui](https://github.com/little-brother/sqlite-gui) | Разработка · базы данных | Небольшой графический редактор SQLite для Windows | C | [GPL-2.0](https://github.com/little-brother/sqlite-gui/blob/master/LICENSE) | 1 249 | [Пост 465](https://t.me/GitHubRadarRu/465) |
 
 ## Лицензия
 
