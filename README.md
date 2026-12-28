@@ -14,7 +14,7 @@
 
 Полные разборы: https://t.me/GitHubRadarRu
 
-**[Подписаться на GitHub Radar](https://t.me/+QkdEQWDnPitiYThi)**
+**[Подписаться на GitHub Radar](https://github-radar-tracker.ya-rojer.workers.dev/r/github-catalog)**
 
 **Каталог с поиском и фильтрами:** [docs/index.html](docs/index.html). Скачайте HTML-файл и откройте его в браузере; он работает без сервера. Это готовая версия для GitHub Pages (если публикация будет включена отдельно).
 
