@@ -12,7 +12,7 @@ main{max-width:1160px;margin:auto;padding:30px 24px 56px}a{color:var(--accent);t
 .masthead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .brand{font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:8px;align-items:center}
 .brand::before{content:"";width:13px;height:13px;border:3px solid var(--accent);border-radius:50%;box-shadow:0 0 0 3px var(--badge)}
-nav{display:flex;gap:18px;font-size:14px;font-weight:650}h1{font-size:clamp(35px,5.5vw,62px);letter-spacing:-.05em;line-height:1.04;margin:30px 0 12px}
+nav{display:flex;gap:18px;font-size:14px;font-weight:650}.subscribe{display:inline-flex;align-items:center;margin-top:18px;padding:10px 16px;background:var(--accent);color:var(--card);border-radius:8px;font-weight:750}.subscribe:hover{text-decoration:none;filter:brightness(.93)}h1{font-size:clamp(35px,5.5vw,62px);letter-spacing:-.05em;line-height:1.04;margin:30px 0 12px}
 .subtitle{max-width:730px;margin:0;color:var(--muted);font-size:18px}
 .filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 14px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:18px}
 .search{grid-column:span 2}label{display:block;color:var(--muted);font-size:13px;font-weight:650;margin-bottom:5px}
@@ -42,6 +42,7 @@ footer{padding-top:32px;color:var(--muted);font-size:13px}
 <div class="masthead"><div class="brand">GitHub Radar</div><nav aria-label="Ссылки"><a href="https://github.com/Krolikxz/GitHubRadar">GitHub</a><a href="https://t.me/GitHubRadarRu">Telegram</a></nav></div>
 <h1>Проекты, которые<br>стоит попробовать.</h1>
 <p class="subtitle">Каталог из GitHub Radar: утилиты, разработка, AI. Найдите подходящий проект, откройте исходники или опубликованный разбор.</p>
+<a class="subscribe" href="https://t.me/+QkdEQWDnPitiYThi">Подписаться на GitHub Radar ↗</a>
 </header>
 <form class="filters" id="filters" role="search">
 <div class="search"><label for="query">Поиск по названию и описанию</label><input id="query" type="search" placeholder="Например, PDF, Rust, Git…" autocomplete="off"></div>
