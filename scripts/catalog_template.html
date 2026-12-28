@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Radar — каталог проектов</title>
+<meta name="description" content="Открытые проекты из Telegram-канала GitHub Radar. Поиск по репозиториям, темам, языкам и лицензиям.">
+<style>
+:root{color-scheme:light dark;--paper:#f5f7fb;--card:#fff;--ink:#172339;--muted:#52627d;--line:#dce4ef;--accent:#0d6758;--accent-ink:#fff;--badge:#e3f3ec}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1160px;margin:auto;padding:30px 24px 56px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.masthead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:8px;align-items:center}
+.brand::before{content:"";width:13px;height:13px;border:3px solid var(--accent);border-radius:50%;box-shadow:0 0 0 3px var(--badge)}
+nav{display:flex;gap:18px;font-size:14px;font-weight:650}h1{font-size:clamp(35px,5.5vw,62px);letter-spacing:-.05em;line-height:1.04;margin:30px 0 12px}
+.subtitle{max-width:730px;margin:0;color:var(--muted);font-size:18px}
+.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 14px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.search{grid-column:span 2}label{display:block;color:var(--muted);font-size:13px;font-weight:650;margin-bottom:5px}
+input,select,button{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-height:44px}
+input:focus,select:focus,button:focus,a:focus{outline:2px solid var(--accent);outline-offset:3px}button{cursor:pointer;font-weight:650}
+.check{display:flex;align-items:center;gap:7px;align-self:end;color:var(--muted);font-size:14px}.check input{width:18px;height:18px;min-height:0;accent-color:var(--accent);padding:0}
+.check label{margin:0;color:inherit;font-weight:500;cursor:pointer}
+.results{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:20px 2px;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:11px}
+article h2{margin:0;font-size:18px;font-weight:750;line-height:1.3;overflow-wrap:anywhere}
+article p{margin:0;color:var(--muted);font-size:14px}
+.topic{display:inline-block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;font-weight:750;color:var(--accent);background:var(--badge);border-radius:20px;padding:4px 10px;align-self:flex-start;max-width:100%;overflow-wrap:anywhere}
+.meta{display:flex;gap:7px;flex-wrap:wrap;font-size:12px;margin-top:auto}
+.meta span,.meta a{border:1px solid var(--line);border-radius:20px;padding:3px 8px;overflow-wrap:anywhere}
+.actions{display:flex;align-items:center;gap:13px;font-size:14px;font-weight:650;flex-wrap:wrap}
+.actions small{font-weight:500;color:var(--muted)}
+.empty{border:1px dashed var(--line);padding:36px;border-radius:12px;text-align:center;color:var(--muted);grid-column:1/-1}
+footer{padding-top:32px;color:var(--muted);font-size:13px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){main{padding:18px 14px 36px}.grid{grid-template-columns:1fr}.filters{padding:12px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.results{align-items:flex-start;flex-direction:column;gap:5px}.subtitle{font-size:16px}.check{grid-column:1/-1}nav{gap:12px}article{padding:15px}}
+@media(prefers-color-scheme:dark){:root{--paper:#0e1624;--card:#172233;--ink:#edf4ff;--muted:#a8b7cc;--line:#344258;--accent:#74dac1;--badge:#23423e}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="masthead"><div class="brand">GitHub Radar</div><nav aria-label="Ссылки"><a href="https://github.com/Krolikxz/GitHubRadar">GitHub</a><a href="https://t.me/GitHubRadarRu">Telegram</a></nav></div>
+<h1>Проекты, которые<br>стоит попробовать.</h1>
+<p class="subtitle">Каталог из GitHub Radar: утилиты, разработка, AI. Найдите подходящий проект, откройте исходники или опубликованный разбор.</p>
+</header>
+<form class="filters" id="filters" role="search">
+<div class="search"><label for="query">Поиск по названию и описанию</label><input id="query" type="search" placeholder="Например, PDF, Rust, Git…" autocomplete="off"></div>
+<div><label for="topic">Категория</label><select id="topic"><option value="">Все категории</option></select></div>
+<div><label for="language">Язык</label><select id="language"><option value="">Все языки</option></select></div>
+<div><label for="license">Лицензия</label><select id="license"><option value="">Все лицензии</option></select></div>
+<div><label for="sort">Сортировка</label><select id="sort"><option value="recent">Новые разборы первыми</option><option value="stars">По звездам</option><option value="name">По названию</option></select></div>
+<div class="check"><input type="checkbox" id="published"><label for="published">С прямой ссылкой на разбор</label></div>
+<div><label for="reset">Сброс</label><button id="reset" type="reset">Очистить фильтры</button></div>
+</form>
+<div class="results"><span id="count" aria-live="polite"></span><span>Звезды — снимок на дату добавления</span></div>
+<section class="grid" id="projects" aria-label="Найденные проекты"></section>
+<noscript><p>Для фильтров требуется JavaScript. <a href="https://github.com/Krolikxz/GitHubRadar#readme">Полный каталог в README</a>.</p></noscript>
+<footer>Первоисточник — публичный README GitHub Radar. Для старых записей метаданные сохранены из исходного списка; прямые ссылки и условия лицензирования указаны, когда проверены. Отсутствие ссылки на старый разбор не означает, что он не существует. Каталог работает локально без сторонних библиотек, аналитики и запросов API.</footer>
+</main>
+<script type="application/json" id="catalog-data">__CATALOG_DATA__</script>
+<script>
+"use strict";
+const projects=JSON.parse(document.getElementById("catalog-data").textContent);
+const form=document.getElementById("filters"), grid=document.getElementById("projects"), count=document.getElementById("count");
+const $=id=>document.getElementById(id);
+const collator=new Intl.Collator("ru",{sensitivity:"base"});
+const friendlyTopic=p=>p.topic.includes(" · ")?p.topic.split(" · ")[0]:p.topic;
+function options(id,values){const select=$(id);[...new Set(values)].filter(Boolean).sort(collator.compare).forEach(value=>{const el=document.createElement("option");el.value=value;el.textContent=value;select.append(el)})}
+options("topic",projects.map(friendlyTopic));options("language",projects.map(p=>p.language));options("license",projects.map(p=>p.license));
+function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node}
+function link(text,url){const a=el("a",null,text);a.href=url;a.rel="noopener noreferrer";return a}
+function card(p){const box=el("article");box.append(el("span","topic",p.topic));
+const heading=el("h2");heading.append(link(p.name,p.url));box.append(heading,el("p",null,p.description));
+const meta=el("div","meta");meta.append(el("span",null,p.language||"Язык не указан"));
+if(p.license_url) meta.append(link(p.license,p.license_url));else meta.append(el("span",null,p.license==="-"?"Лицензия не указана":p.license));
+if(p.stars!==null)meta.append(el("span",null,"★ "+p.stars.toLocaleString("ru-RU")));box.append(meta);
+const actions=el("div","actions");actions.append(link("Репозиторий ↗",p.url));
+if(p.post_url)actions.append(link("Разбор ↗",p.post_url));else actions.append(el("small",null,"Из прежнего списка"));
+box.append(actions);return box}
+function render(){
+const q=$("query").value.toLocaleLowerCase("ru").trim().split(/\s+/).filter(Boolean);
+let rows=projects.filter(p=>{const hay=[p.name,p.description,p.topic,p.language,p.license].join(" ").toLocaleLowerCase("ru");
+return q.every(word=>hay.includes(word))&&(!$("topic").value||friendlyTopic(p)===$("topic").value)&&(!$("language").value||p.language===$("language").value)&&(!$("license").value||p.license===$("license").value)&&(!$("published").checked||Boolean(p.post_url))});
+const sort=$("sort").value;if(sort==="stars")rows.sort((a,b)=>(b.stars??-1)-(a.stars??-1));else if(sort==="name")rows.sort((a,b)=>collator.compare(a.name,b.name));else rows.sort((a,b)=>Number(b.verified)-Number(a.verified));
+count.textContent="Найдено "+rows.length+" из "+projects.length;grid.replaceChildren();
+if(!rows.length)grid.append(el("div","empty","Нет совпадений. Попробуйте убрать один из фильтров или изменить запрос."));
+else grid.append(...rows.map(card));
+}
+form.addEventListener("input",render);form.addEventListener("submit",e=>e.preventDefault());form.addEventListener("reset",()=>setTimeout(render,0));render();
+</script>
+</body></html>

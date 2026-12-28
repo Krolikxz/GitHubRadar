@@ -14,6 +14,8 @@
 
 Полные разборы: https://t.me/GitHubRadarRu
 
+**Каталог с поиском и фильтрами:** [docs/index.html](docs/index.html). Скачайте HTML-файл и откройте его в браузере; он работает без сервера. Это готовая версия для GitHub Pages (если публикация будет включена отдельно).
+
 ---
 
 ## CLI и инструменты для агентов
@@ -93,6 +95,10 @@
 | [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit) | Разработка · Git | Графический клиент Git для Windows, macOS и Linux | C# | [MIT](https://github.com/sourcegit-org/sourcegit/blob/master/LICENSE) | 6 931 | [Пост 463](https://t.me/GitHubRadarRu/463) |
 | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Техника · PDF | Редактирование, преобразование и автоматизация PDF на своем сервере; часть функций лицензируется отдельно | TypeScript | [Open-core: MIT + отдельные лицензии](https://github.com/Stirling-Tools/Stirling-PDF/blob/main/LICENSE) | 100 117 | [Пост 464](https://t.me/GitHubRadarRu/464) |
 | [little-brother/sqlite-gui](https://github.com/little-brother/sqlite-gui) | Разработка · базы данных | Небольшой графический редактор SQLite для Windows | C | [GPL-2.0](https://github.com/little-brother/sqlite-gui/blob/master/LICENSE) | 1 249 | [Пост 465](https://t.me/GitHubRadarRu/465) |
+
+## Обновление каталога
+
+Добавляйте только уже опубликованные разборы в таблицу README, с прямой ссылкой на пост и проверенной лицензией. Затем выполните `python3 scripts/build_catalog.py`, чтобы обновить HTML-каталог из этого списка. Скрипту не нужны внешние зависимости, ключи и доступ к сети.
 
 ## Лицензия
 
